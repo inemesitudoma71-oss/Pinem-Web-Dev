@@ -5,5 +5,5 @@ generated = []
 id = "AGMSD3K9Zoj6MVZ76z1OB"
 uri = "file://pinem-digital-static.zip"
 type = "unspecified"
-title = "PINEM Web Dev — Static Site Build"
-description = "Ready-to-host static files (HTML, CSS, JS, assets). Upload the contents of the public/ folder to any web host."
+title = "PINEM Web Dev — Static Site Build (Fixed)"
+description = "Static files with relative asset paths — works when opened directly from your computer or uploaded to any web host."
