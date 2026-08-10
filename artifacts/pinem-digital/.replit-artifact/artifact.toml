@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "PINEM Digital"
+description = "A one-page business landing page for PINEM Digital, a digital agency. Features a hero section, services section, and a WhatsApp contact button. Clean and professional design."
+version = "1.0.0"
+id = "artifacts/pinem-digital"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22942
+
+[services.development]
+run = "pnpm --filter @workspace/pinem-digital run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pinem-digital", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/pinem-digital/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22942"
+BASE_PATH = "/"
