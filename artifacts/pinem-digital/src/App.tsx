@@ -86,8 +86,9 @@ export default function App() {
       {/* Navbar */}
       <nav className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${isScrolled ? 'py-4 bg-background/80 backdrop-blur-xl border-b border-border shadow-lg shadow-black/20' : 'py-6 bg-transparent'}`}>
         <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
-          <div className="cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-            <img src={pinemLogo} alt="PINEM Web Dev" className="h-10 md:h-12 w-auto" />
+          <div className="cursor-pointer flex flex-col leading-none" onClick={() => window.scrollTo(0, 0)}>
+            <span className="font-display font-extrabold text-xl md:text-2xl tracking-tight text-white">PINEM <span className="text-primary">WEB DEV</span></span>
+            <span className="text-[10px] tracking-[0.2em] text-muted-foreground uppercase font-medium">We Build. You Grow.</span>
           </div>
           
           <div className="hidden md:flex items-center gap-8">
@@ -197,14 +198,10 @@ export default function App() {
                      transition={{ duration: 0.8, delay: 0.5 }}
                      className="relative w-[90%] max-w-[500px] aspect-[16/10] bg-[#0A0C16] rounded-t-2xl rounded-b-lg border border-border shadow-[0_30px_100px_rgba(59,91,255,0.4)] flex flex-col"
                    >
-                     {/* Screen Content */}
-                     <div className="flex-1 relative overflow-hidden bg-gradient-to-br from-[#12162A] to-[#0A0C16] p-8 flex items-center justify-center rounded-t-[15px]">
-                        {/* Glowing orb */}
-                        <div className="absolute w-48 h-48 bg-primary/40 rounded-full blur-[60px]"></div>
-                        {/* Grid */}
-                        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNykiLz48L3N2Zz4=')]"></div>
-
-                        <img src={pinemLogo} alt="Pinem Logo" className="w-48 relative z-10 drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]" />
+                     {/* Screen Content - light bg so logo PNG blends naturally */}
+                     <div className="flex-1 relative overflow-hidden bg-gradient-to-br from-[#eef0f8] to-[#dde2f4] p-8 flex items-center justify-center rounded-t-[15px]">
+                        <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'radial-gradient(circle, #3B5BFF 1px, transparent 1px)', backgroundSize: '24px 24px' }}></div>
+                        <img src={pinemLogo} alt="Pinem Logo" className="w-48 relative z-10" />
                      </div>
                      {/* Keyboard base */}
                      <div className="h-4 bg-muted/80 border-t border-white/5 rounded-b-lg flex justify-center items-start pt-1">
@@ -388,11 +385,11 @@ export default function App() {
         <div className="absolute bottom-0 left-0 w-full h-[300px] bg-primary/5 rounded-t-full blur-3xl pointer-events-none -translate-y-[-50%]"></div>
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8 mb-12">
-            <div className="flex flex-col items-center md:items-start gap-4">
-              <img src={pinemLogo} alt="PINEM Web Dev" className="h-12 w-auto" />
-              <p className="font-display font-bold tracking-widest text-primary uppercase text-sm">
-                We Build. You Grow.
-              </p>
+            <div className="flex flex-col items-center md:items-start gap-3">
+              <div className="flex flex-col leading-none">
+                <span className="font-display font-extrabold text-2xl tracking-tight text-white">PINEM <span className="text-primary">WEB DEV</span></span>
+                <span className="text-[10px] tracking-[0.2em] text-muted-foreground uppercase font-medium mt-1">We Build. You Grow.</span>
+              </div>
             </div>
             <div className="text-center md:text-right">
               <p className="font-display font-bold uppercase tracking-widest text-white/50 text-sm mb-2">
