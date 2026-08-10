@@ -216,8 +216,11 @@ export default function App() {
         </div>
       </section>
 
+      {/* White Stripe Divider */}
+      <div className="w-full h-1.5 bg-white" />
+
       {/* Feature Pills Strip */}
-      <section className="relative z-20 -mt-10 mb-20">
+      <section className="relative z-20 mt-0 mb-20">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {featurePills.map((feature, idx) => (
